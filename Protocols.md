@@ -6,9 +6,11 @@ All others are not included and just on our ToDo.
 
 * Frsky
  * **normal telemetry data (Frsky GPS) 1Hz only**
+  * **FRSKY_X**
+  * **FRSKY_D**
  * **DIY Arduino Frsky GPS (5Hz or more)**
  * MultiWii2Frsky
- * APM2Frsky
+ * mavlink2Frsky
  * DIY Arduino Naza2Frsky
 
 * HoTT
