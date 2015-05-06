@@ -13,7 +13,7 @@ Hier findet ihr die Ports und was an diese angeschlossen werden muss / kann.
 * D12
 * D13 LED
 * A0 Battery Monitor
-* A1
+* A1 Buzzer
 * A3
 * A4 I2C
 * A5 I2C
