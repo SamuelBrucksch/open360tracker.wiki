@@ -23,5 +23,5 @@ All others are not included and just on our ToDo.
 * 433/868/915Mhz 3DR radio
  * **Mavlink**
  * Multiwii
- * direct GPS data (NMEA)
+ * **direct GPS data (NMEA)**
  * any other protocol that is open 
