@@ -6,5 +6,5 @@
  * [Local GPS](https://github.com/SamuelBrucksch/open360tracker/wiki/Tracker-GPS)
  * [Slipring](https://github.com/SamuelBrucksch/open360tracker/wiki/Slipring)
 * APM & MEGA2560
- * [Anschlussdiagram_APM]
+ * [Anschlussdiagram_APM](https://github.com/SamuelBrucksch/open360tracker/wiki/APM_Anschlussdiagram)
 * [Protocols](https://github.com/SamuelBrucksch/open360tracker/wiki/Protocols)
