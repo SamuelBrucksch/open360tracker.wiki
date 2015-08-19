@@ -2,6 +2,6 @@ You can connect a GPS module to the tracker. It will set the current position of
 
 For Mediatek modules these settings will be set automatically, so no need to configure anything here.
 
-TX of GPS needs to be connected to D8
+TX of GPS needs to be connected to the Pin described in the [Connections Diagram](https://github.com/SamuelBrucksch/open360tracker/wiki/Anschlussdiagram)
 
-RX of GPS needs to be connected to D7 (important for auto configuration of GPS)
+RX of GPS needs to be connected to the Pin described in the [Connections Diagram](https://github.com/SamuelBrucksch/open360tracker/wiki/Anschlussdiagram) (important for auto configuration of GPS)
